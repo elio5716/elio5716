@@ -36,3 +36,8 @@ Université La Sagesse — Lebanon
 📫 Connect With Me
 
 - GitHub: "@elio5716" (https://github.com/elio5716)
+- ## 🌐 Personal Portfolio
+
+Check out my portfolio website to explore my background, technical skills, and academic projects.
+
+🔗 [Visit My Portfolio](https://elio5716.github.io/my-portfolio/)
